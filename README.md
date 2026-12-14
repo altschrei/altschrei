@@ -60,7 +60,7 @@ Wed ······································
 Fri ·····················································
     ··············································o······
 
-               19 contributions in the last year
+               18 contributions in the last year
 ```
 <!--END_SECTION:activity-->
 
